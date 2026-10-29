@@ -64,6 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dext is a company surfaced as a portfolio company of insight-partners and added to the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the enrichment pipeline.
+Dext is bookkeeping automation software for businesses, accountants and bookkeepers (formerly Receipt Bank / Dext Precision / Dext Commerce). It captures receipts, invoices and bank statements, extracts and validates the data with high accuracy, and publishes it into accounting software such as Xero, QuickBooks, Sage, Zoho and MYOB. Dext serves over 700,000 customers worldwide across the UK, US, Canada, Australia, France and South Africa. For accounting practices, Dext exposes a read-only Data Health & Insights REST API that returns client data-health metrics and rolling activity statistics, authenticated with practice-scoped bearer tokens and rate limited to 60 requests per minute.
 
-Backed by: insight-partners — https://www.receipt-bank.com/
+**Areas:** Company · Accounting · Bookkeeping · Receipts · Expense Management · Financial Automation · Data Health · OCR
+
+## Dext on APIs.io
+
+Everything profiled for Dext is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dext/](https://apis.io/providers/dext/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Dext Clients API](https://apis.io/apis/dext/dext-clients-api/) — Practice client data-health metrics and activity statistics
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [dext](https://apis.io/servers/dext/dext/)
+
+#### Collections (1)
+
+Postman and Open Collection request collections.
+
+- [Dext Data Health & Insights Clients API](https://apis.io/collections/dext/open-dext-clients-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Dext Data Health Overlay](https://apis.io/overlays/dext/dext-data-health-overlay/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Dext Authentication](https://apis.io/security/dext/dext-authentication/)
+- [Dext Domain Security](https://apis.io/security/dext/dext-domain-security/)
+- [Dext Trust Center](https://apis.io/security/dext/dext-trust-center/)
+- [Dext Vulnerability Disclosure](https://apis.io/security/dext/dext-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Dext Rate Limits](https://apis.io/rate-limits/dext/dext-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://dext.com/)
+- [Documentation](https://help.dext.com/en/articles/272702-data-health-insights-api)
+- [Getting started](https://help.dext.com/en/articles/272702-data-health-insights-api)
+- [API reference](https://help.dext.com/en/articles/272702-data-health-insights-api)
+- [Pricing](https://dext.com/en/business/pricing)
+- [Sign up](https://app.dext.com/)
+- [Support](https://help.dext.com/)
+- [Blog](https://dext.com/en/blog)
+- [Security](https://dext.com/us/security)
+- [Compliance](https://dext.com/us/security)
+- [Terms of service](https://dext.com/us/terms-and-conditions)
+- [Privacy policy](https://dext.com/us/privacy-policy)
+- [GitHub](https://github.com/dext)
+- [Status](https://status.dext.com/)
+
+## API Evangelist rating
+
+**Kin Score 51.3** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 50.2 |
+| Contract governance | 4.5 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 49.4 |
+| Access clarity | 60.5 |
+
+**Agent readiness 26.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 28.1** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dext/](https://apis.io/providers/dext/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Dext: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/dext/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
