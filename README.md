@@ -86,17 +86,38 @@ Model Context Protocol servers that expose the API to agents.
 
 - [dext](https://apis.io/servers/dext/dext/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Dext Agentic Access](https://apis.io/agentic-access/dext/dext-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [ActivityStats](https://apis.io/schemas/dext/dext-activity-stats/)
+- [ClientDetail](https://apis.io/schemas/dext/dext-client-detail/)
+- [ClientSummary](https://apis.io/schemas/dext/dext-client-summary/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
 
 - [Dext Data Health & Insights Clients API](https://apis.io/collections/dext/open-dext-clients-api/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Dext Clients Api Phrasing Overlay](https://apis.io/overlays/dext/dext-clients-api-phrasing-overlay/)
 - [Dext Data Health Overlay](https://apis.io/overlays/dext/dext-data-health-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dext API Rules](https://apis.io/rules/dext/dext-rules/)
 
 #### Security (4)
 
@@ -107,11 +128,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Dext Trust Center](https://apis.io/security/dext/dext-trust-center/)
 - [Dext Vulnerability Disclosure](https://apis.io/security/dext/dext-vulnerability-disclosure/)
 
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Dext Plans Pricing](https://apis.io/plans/dext/dext-plans-pricing/)
+- [Dext Price Estimates](https://apis.io/plans/dext/dext-price-estimates/)
+
 #### Rate limits (1)
 
 Published request limits.
 
 - [Dext Rate Limits](https://apis.io/rate-limits/dext/dext-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Dext Finops](https://apis.io/finops/dext/dext-finops/)
 
 ## Where to find this API
 
@@ -124,6 +158,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://dext.com/en/business/pricing)
 - [Sign up](https://app.dext.com/)
 - [Support](https://help.dext.com/)
+- [Changelog](https://dext.com/us/resources/whats-new)
 - [Blog](https://dext.com/en/blog)
 - [Security](https://dext.com/us/security)
 - [Compliance](https://dext.com/us/security)
@@ -134,18 +169,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 50.2 |
-| Contract governance | 4.5 |
-| Operational transparency | 50.0 |
+| Contract quality | 54.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 49.4 |
-| Access clarity | 60.5 |
+| Access clarity | 97.9 |
 
-**Agent readiness 26.4** — agent-aware
+**Agent readiness 32.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -155,13 +190,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
@@ -170,6 +205,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.1** — Health
 
